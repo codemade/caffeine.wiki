@@ -1,0 +1,32 @@
+Welcome to the caffeine wiki!
+
+# use cases
+## Filter article list
+- by intensity
+- category
+
+## Add article to shopping cart
+1. Select article to show details.
+2. Click the "Add" button to add the article to the shopping cart.
+3. Badge beside the shopping cart link shows the number of added articles.
+
+## show shopping cart overview
+1. Click the shopping cart button
+2. Show article information about price and amount
+3. Show total price
+4. Indicate if the article pack size is not valid
+
+## Change amount of added article
+
+## Remove article from shopping cart
+
+## Redeem a coupon
+
+## Submit order
+- Show article overview and price.
+- Redirect to the "Thank you" page. 
+- Clear the shopping cart. 
+
+Mockup:
+![](https://cloud.githubusercontent.com/assets/6024397/9137567/ea8f055c-3d1e-11e5-8a3c-eecad995387c.jpg)
+
