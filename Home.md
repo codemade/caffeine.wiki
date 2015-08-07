@@ -1,6 +1,6 @@
 Welcome to the caffeine wiki!
 
-# use cases
+# Use Cases
 ## Filter article list
 - by intensity
 - by confection (25ml (Ristretto), 40ml (Espresso), 110ml (Lungo))
@@ -11,7 +11,7 @@ Welcome to the caffeine wiki!
 2. Click the "Add" button to add the article to the shopping cart.
 3. Badge beside the shopping cart link shows the number of added articles.
 
-## show shopping cart overview
+## Show shopping cart overview
 1. Click the shopping cart button
 2. Show article information about price and amount
 3. Show total price
