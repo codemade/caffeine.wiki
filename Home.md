@@ -3,7 +3,8 @@ Welcome to the caffeine wiki!
 # use cases
 ## Filter article list
 - by intensity
-- category
+- by confection (25ml (Ristretto), 40ml (Espresso), 110ml (Lungo))
+- by flavor (e.g. fruity, ...)
 
 ## Add article to shopping cart
 1. Select article to show details.
@@ -29,4 +30,3 @@ Welcome to the caffeine wiki!
 
 # Mockup
 ![](https://cloud.githubusercontent.com/assets/6024397/9137567/ea8f055c-3d1e-11e5-8a3c-eecad995387c.jpg)
-
