@@ -27,6 +27,6 @@ Welcome to the caffeine wiki!
 - Redirect to the "Thank you" page. 
 - Clear the shopping cart. 
 
-Mockup:
+# Mockup
 ![](https://cloud.githubusercontent.com/assets/6024397/9137567/ea8f055c-3d1e-11e5-8a3c-eecad995387c.jpg)
 
