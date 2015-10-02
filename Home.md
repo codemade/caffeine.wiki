@@ -30,3 +30,4 @@ Welcome to the caffeine wiki!
 
 # Mockup
 ![](https://cloud.githubusercontent.com/assets/6024397/9137567/ea8f055c-3d1e-11e5-8a3c-eecad995387c.jpg)
+![](https://cloud.githubusercontent.com/assets/6024397/10123528/1127e95a-653c-11e5-99c2-903775cba379.png)
